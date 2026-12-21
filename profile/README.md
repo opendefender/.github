@@ -1,218 +1,47 @@
-<div align="center">
+# OpenDefender
 
-<!-- Animated Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24,27&height=200&section=header&text=OpenDefender&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=fff&desc=The%20Open%20Source%20Security%20Shield&descAlignY=55&descSize=20">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,12,16&height=200&section=header&text=OpenDefender&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=000&desc=The%20Open%20Source%20Security%20Shield&descAlignY=55&descSize=20" alt="OpenDefender Banner">
-</picture>
+Open-source risk and security software for banks, microfinance institutions and SMEs.
+Built in Douala, Cameroon. Self-hosted or hosted. We only claim what a test proves.
 
-<br/>
+[Website](https://opendefender.app/?utm_source=github&utm_medium=org_profile) ·
+[X](https://x.com/OpenDefender) ·
+[contact@opendefender.app](mailto:contact@opendefender.app)
 
-<!-- Typing SVG -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+the+Future+of+Cybersecurity;Join+Our+Security+Revolution!" alt="Typing SVG" /></a>
+## Products
 
-<br/>
+### [OpenDefender Risk](https://github.com/opendefender/Risk)
 
-<!-- Social Badges with Hover Effects -->
-<p>
-  <a href="https://opendefender.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_Website-Visit_Now-0ea5e9?style=for-the-badge&labelColor=1e293b&logoColor=white" alt="Website">
-  </a>
-  <a href="https://x.com/OpenDefender">
-    <img src="https://img.shields.io/badge/🐦_Twitter-Follow_Us-1DA1F2?style=for-the-badge&labelColor=1e293b&logoColor=white" alt="Twitter">
-  </a>
-  <a href="https://github.com/opendefender">
-    <img src="https://img.shields.io/github/stars/opendefender?style=for-the-badge&logo=github&labelColor=1e293b&color=facc15&logoColor=white" alt="GitHub Stars">
-  </a>
-  <a href="https://github.com/opendefender">
-    <img src="https://img.shields.io/github/followers/opendefender?style=for-the-badge&logo=github&labelColor=1e293b&color=8b5cf6&logoColor=white" alt="Followers">
-  </a>
-</p>
+**The open-source risk register where every score shows its arithmetic.**
 
-<br/>
+- **A score you can check.** Probability × impact × asset criticality, the same formula
+  for every risk, with fixed thresholds.
+- **Risk in money.** A FAIR-style annual loss expectancy per risk, computed in XAF and
+  shown in eight currencies (Beta).
+- **Regional frameworks next to the global ones.** COBAC, BCEAO and ANTIC Cameroon ship
+  with the product; ISO 27001, NIST CSF, SOC 2, DORA, NIS2 and more are importable.
+  Control text is reformulated and pending professional review (Beta).
+- **Yours to run.** AGPL-3.0 core, one installer script, no plan cap on users, risks or
+  assets when self-hosted (Beta).
 
-<!-- Animated Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=opendefender&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=facc15&text_color=ffffff&ring_color=3b82f6&hide=contribs" alt="GitHub Stats" height="180"/>
+Every capability in its README carries a maturity level and the test or claim behind it.
+The hosted beta opens on 18 January 2027.
 
-<br/><br/>
+[Repository](https://github.com/opendefender/Risk) ·
+[Self-host it](https://github.com/opendefender/Risk#quick-start-self-hosting) ·
+[Hosted beta](https://risk.opendefender.app/?utm_source=github&utm_medium=org_profile) ·
+[Discussions](https://github.com/opendefender/Risk/discussions)
 
-</div>
+### [OpenCert](https://github.com/opendefender/OpenCert)
 
-<!-- Glowing Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+TLS certificate monitoring: expiry, validity and history across many domains.
+AGPL-3.0, Docker Compose. Early stage: the latest release is v0.1.0.
 
-<br/>
+## Contributing
 
-## 🎯 **Our Mission**
+- Questions and ideas: [Risk Discussions](https://github.com/opendefender/Risk/discussions)
+- Bugs: [open an issue on Risk](https://github.com/opendefender/Risk/issues/new)
+- Security reports: follow [the security policy](https://github.com/opendefender/Risk/security/policy), never a public issue
+- Code: read [CONTRIBUTING.md](https://github.com/opendefender/Risk/blob/develop/CONTRIBUTING.md); every commit is signed off (`git commit -s`)
 
-<table>
-<tr>
-<td width="50%">
-
-### 💫 Vision
-OpenDefender is revolutionizing **cybersecurity** by making it accessible to everyone. Our vision: a world where every organization, regardless of size, can effectively protect against digital threats.
-
-</td>
-<td width="50%">
-
-### 🚀 Innovation
-We develop **enterprise-grade** tools with an open source spirit. No compromise between professional quality and accessibility.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- Featured Projects Section -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 💎 **Why Choose OpenDefender?**
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-### 🔓 Open Source
-```yaml
-✓ Transparent code
-✓ Full audit possible
-✓ Zero licensing costs
-✓ Infinite customization
-✓ Active community
-```
-
-</td>
-<td align="center" width="33%">
-
-### 🏢 Enterprise-Ready
-```yaml
-✓ Production-ready
-✓ Scalable architecture
-✓ Enhanced security
-✓ Complete documentation
-✓ Professional support
-```
-
-</td>
-<td align="center" width="33%">
-
-### 🤝 Community-Driven
-```yaml
-✓ Open development
-✓ Valued contributions
-✓ Community support
-✓ Shared roadmap
-✓ Total transparency
-```
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 🎨 **Join the Revolution**
-
-<div align="center">
-
-<table>
-<tr>
-<td width="25%" align="center">
-
-### 👨‍💻
-### Developers
-Contribute code  
-Propose features  
-Improve architecture
-
-<br/>
-
-<a href="https://github.com/opendefender/OpenRisk/contribute">
-  <img src="https://img.shields.io/badge/Contribute-Start_Now-3b82f6?style=for-the-badge" alt="Contribute">
-</a>
-
-</td>
-<td width="25%" align="center">
-
-### 🔒
-### Security Experts
-Audit the code  
-Share your insights  
-Strengthen security
-
-<br/>
-
-<a href="https://github.com/opendefender/OpenRisk/security">
-  <img src="https://img.shields.io/badge/Security-Report-ef4444?style=for-the-badge" alt="Security">
-</a>
-
-</td>
-<td width="25%" align="center">
-
-### 📚
-### Enthusiasts
-Write tutorials  
-Translate docs  
-Create content
-
-<br/>
-
-<a href="https://github.com/opendefender">
-  <img src="https://img.shields.io/badge/Docs-Improve-8b5cf6?style=for-the-badge" alt="Docs">
-</a>
-
-</td>
-<td width="25%" align="center">
-
-### 🐛
-### Testers
-Test releases  
-Report bugs  
-Validate fixes
-
-<br/>
-
-<a href="https://github.com/opendefender/OpenRisk/issues/new">
-  <img src="https://img.shields.io/badge/Issues-Report-facc15?style=for-the-badge" alt="Issues">
-</a>
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align="center">
-
-### 🌟 **If you like our work, give us a star!**
-
-<br/>
-
-<!-- Animated Star Button -->
-<a href="https://github.com/opendefender">
-  <img src="https://img.shields.io/github/stars/opendefender?style=social&label=Star&maxAge=2592000" alt="GitHub Stars">
-</a>
-
-<br/><br/>
-
-### **Built with ❤️ by the OpenDefender community**
-
-<img src="https://komarev.com/ghpvc/?username=opendefender&label=Profile%20views&color=3b82f6&style=for-the-badge" alt="Profile Views">
-
-<br/><br/>
-
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24,27&height=100&section=footer" alt="Footer">
-
-</div>
+If our work is useful to you, a star on [Risk](https://github.com/opendefender/Risk)
+helps other risk teams find it.
