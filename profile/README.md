@@ -1,7 +1,8 @@
 # OpenDefender
 
 Open-source risk and security software for banks, microfinance institutions and SMEs.
-Built in Douala, Cameroon. Self-hosted or hosted. We only claim what a test proves.
+Built in Douala, Cameroon. Self-hosted today; the hosted beta opens on 18 January 2027.
+We label every claim with its maturity and its evidence.
 
 [Website](https://opendefender.app/?utm_source=github&utm_medium=org_profile) ·
 [X](https://x.com/OpenDefender) ·
@@ -23,8 +24,8 @@ Built in Douala, Cameroon. Self-hosted or hosted. We only claim what a test prov
 - **Yours to run.** AGPL-3.0 core, one installer script, no plan cap on users, risks or
   assets when self-hosted (Beta).
 
-Every capability in its README carries a maturity level and the test or claim behind it.
-The hosted beta opens on 18 January 2027.
+Every capability in its README capability tables carries a maturity level and the test
+or claim behind it.
 
 [Repository](https://github.com/opendefender/Risk) ·
 [Self-host it](https://github.com/opendefender/Risk#quick-start-self-hosting) ·
@@ -34,7 +35,7 @@ The hosted beta opens on 18 January 2027.
 ### [OpenCert](https://github.com/opendefender/OpenCert)
 
 TLS certificate monitoring: expiry, validity and history across many domains.
-AGPL-3.0, Docker Compose. Early stage: the latest release is v0.1.0.
+AGPL-3.0, Docker Compose. The latest release is v0.1.0.
 
 ## Contributing
 
