@@ -1,7 +1,7 @@
 # OpenDefender
 
 Open-source risk and security software for banks, microfinance institutions and SMEs.
-Built in Douala, Cameroon. Self-hosted today; the hosted beta opens on 18 January 2027.
+Self-hosted today; the hosted beta opens on 18 January 2027.
 We label every claim with its maturity and its evidence.
 
 [Website](https://opendefender.app/?utm_source=github&utm_medium=org_profile) ·
