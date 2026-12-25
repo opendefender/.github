@@ -22,7 +22,7 @@ We label every claim with its maturity and its evidence.
 - **Compliance and evidence.** Gap analysis and reports per framework, audits with
   remediation plans, and an evidence library that flags what is missing or expiring.
 - **Vendors.** Questionnaires sent by link, with no account needed on their side, and a
-  score for each vendor (Beta).
+  score for each vendor. Self-hosted, or on the Business and Enterprise plans (Beta).
 - **A score you can check.** Probability × impact × asset criticality for the risks you
   enter, with fixed thresholds.
 - **Risk in money.** A FAIR-style annual loss expectancy per risk, computed in XAF and
