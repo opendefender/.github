@@ -1,21 +1,30 @@
 # OpenDefender
 
-Open-source risk and security software for banks, microfinance institutions and SMEs.
+Open-source software for risk, compliance and security teams.
 Self-hosted today; the hosted beta opens on 18 January 2027.
 We label every claim with its maturity and its evidence.
 
 [Website](https://opendefender.app/?utm_source=github&utm_medium=org_profile) ·
 [X](https://x.com/OpenDefender) ·
+[LinkedIn](https://www.linkedin.com/company/opendefender/) ·
 [contact@opendefender.app](mailto:contact@opendefender.app)
 
 ## Products
 
 ### [OpenDefender Risk](https://github.com/opendefender/Risk)
 
-**The open-source risk register where every score shows its arithmetic.**
+**Risk, compliance and evidence, connected in one open-source GRC platform.**
 
-- **A score you can check.** Probability × impact × asset criticality, the same formula
-  for every risk, with fixed thresholds.
+- **Risks and treatment.** A risk register, mitigation plans, approval workflows and
+  incidents with their timeline.
+- **Assets.** Inventory, dependencies and topology, next to a prioritised
+  vulnerability register.
+- **Compliance and evidence.** Gap analysis and reports per framework, audits with
+  remediation plans, and an evidence library that flags what is missing or expiring.
+- **Vendors.** Questionnaires sent by link, with no account needed on their side, and a
+  score for each vendor (Beta).
+- **A score you can check.** Probability × impact × asset criticality for the risks you
+  enter, with fixed thresholds.
 - **Risk in money.** A FAIR-style annual loss expectancy per risk, computed in XAF and
   shown in eight currencies (Beta).
 - **Regional frameworks next to the global ones.** COBAC, BCEAO and ANTIC Cameroon ship
